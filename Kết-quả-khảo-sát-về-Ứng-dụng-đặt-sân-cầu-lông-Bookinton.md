@@ -26,6 +26,7 @@
 <li data-start="617" data-end="636">
 <p data-start="619" data-end="636">Nam: 84 (71,2%)</p>
 </li>
+![Câu 1: Giới tính](https://github.com/MobileAppL01/Mobile-App-Dev/raw/main/chart-img/cau1.png)
 <li data-start="637" data-end="653">
 <p data-start="639" data-end="653">Nữ: 33 (28%)</p>
 </li>
