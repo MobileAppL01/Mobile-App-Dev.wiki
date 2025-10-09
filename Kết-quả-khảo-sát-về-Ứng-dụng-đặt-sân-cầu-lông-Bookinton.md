@@ -30,7 +30,7 @@
 <p data-start="639" data-end="653">Nữ: 33 (28%)</p>
 </li>
 <li data-start="654" data-end="671">
-<p data-start="656" data-end="671">Gay: 1 (0,8%)</p>
+<p data-start="656" data-end="671">Khác: 1 (0,8%)</p>
 </li>
 </ul>
 <p data-start="673" data-end="801">➡️ Đa số người tham gia là nam, phù hợp với đặc thù môn cầu lông. Ứng dụng nên tối ưu giao diện phù hợp với nhóm người dùng nam.</p>
