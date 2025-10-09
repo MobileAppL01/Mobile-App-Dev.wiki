@@ -17,7 +17,7 @@
 </li>
 </ul>
 <blockquote data-start="429" data-end="558">
-<p data-start="431" data-end="558">💡 <strong data-start="434" data-end="447">Nhận xét:</strong> Khảo sát đã thu thập được lượng dữ liệu lớn hơn kỳ vọng, phản ánh khá tốt nhu cầu của nhóm đối tượng mục tiêu.</p>
+<p data-start="431" data-end="558"> <strong data-start="434" data-end="447">Nhận xét:</strong> Khảo sát đã thu thập được lượng dữ liệu lớn hơn kỳ vọng, phản ánh khá tốt nhu cầu của nhóm đối tượng mục tiêu.</p>
 </blockquote>
 <hr data-start="560" data-end="563">
 <h2 data-start="565" data-end="590">1.2. Trình bày dữ liệu</h2>
@@ -33,7 +33,7 @@
 <p data-start="656" data-end="671">Khác: 1 (0,8%)</p>
 </li>
 </ul>
-<p data-start="673" data-end="801">➡️ Đa số người tham gia là nam, phù hợp với đặc thù môn cầu lông. Ứng dụng nên tối ưu giao diện phù hợp với nhóm người dùng nam.</p>
+<p data-start="673" data-end="801">Đa số người tham gia là nam, phù hợp với đặc thù môn cầu lông. Ứng dụng nên tối ưu giao diện phù hợp với nhóm người dùng nam.</p>
 <hr data-start="803" data-end="806">
 <h3 data-start="808" data-end="832"><strong data-start="812" data-end="822">Câu 2:</strong> Nhóm tuổi</h3>
 <ul data-start="833" data-end="921">
@@ -50,7 +50,7 @@
 <p data-start="902" data-end="921">Trên 40: 1 (0,8%)</p>
 </li>
 </ul>
-<p data-start="923" data-end="1001">➡️ Phần lớn là sinh viên đại học → yêu cầu <strong data-start="966" data-end="1000">giao diện trẻ trung, năng động</strong>.</p>
+<p data-start="923" data-end="1001">Phần lớn là sinh viên đại học → yêu cầu <strong data-start="966" data-end="1000">giao diện trẻ trung, năng động</strong>.</p>
 <hr data-start="1003" data-end="1006">
 <h3 data-start="1008" data-end="1062"><strong data-start="1012" data-end="1022">Câu 3:</strong> Bạn thường chơi cầu lông theo nhóm nào?</h3>
 <ul data-start="1063" data-end="1192">
@@ -67,7 +67,7 @@
 <p data-start="1164" data-end="1192">Tham gia lớp/CLB: 9 (7,6%)</p>
 </li>
 </ul>
-<p data-start="1194" data-end="1237">➡️ Nên có <strong data-start="1204" data-end="1236">tính năng nhóm/đặt sân chung</strong>.</p>
+<p data-start="1194" data-end="1237">Nên có <strong data-start="1204" data-end="1236">tính năng nhóm/đặt sân chung</strong>.</p>
 <hr data-start="1239" data-end="1242">
 <h3 data-start="1244" data-end="1281"><strong data-start="1248" data-end="1258">Câu 4:</strong> Tần suất chơi cầu lông</h3>
 <ul data-start="1282" data-end="1483">
@@ -87,7 +87,7 @@
 <p data-start="1456" data-end="1483">Khác/Không chơi: 5 (4,2%)</p>
 </li>
 </ul>
-<p data-start="1485" data-end="1567">➡️ Người chơi có tần suất không quá cao, nhưng vẫn <strong data-start="1536" data-end="1566">duy trì đều đặn hàng tháng</strong>.</p>
+<p data-start="1485" data-end="1567">Người chơi có tần suất không quá cao, nhưng vẫn <strong data-start="1536" data-end="1566">duy trì đều đặn hàng tháng</strong>.</p>
 <hr data-start="1569" data-end="1572">
 <h3 data-start="1574" data-end="1612"><strong data-start="1578" data-end="1588">Câu 5:</strong> Khung giờ chơi cầu lông</h3>
 <ul data-start="1613" data-end="1690">
@@ -101,7 +101,7 @@
 <p data-start="1668" data-end="1690">Buổi tối: 61 (51,7%)</p>
 </li>
 </ul>
-<p data-start="1692" data-end="1771">➡️ Buổi <strong data-start="1700" data-end="1725">tối là khung giờ vàng</strong> → nên thêm khuyến mãi vào các khung giờ khác.</p>
+<p data-start="1692" data-end="1771">Buổi <strong data-start="1700" data-end="1725">tối là khung giờ vàng</strong> → nên thêm khuyến mãi vào các khung giờ khác.</p>
 <hr data-start="1773" data-end="1776">
 <h3 data-start="1778" data-end="1811"><strong data-start="1782" data-end="1792">Câu 6:</strong> Ngày chơi cầu lông</h3>
 <ul data-start="1812" data-end="1891">
@@ -115,7 +115,7 @@
 <p data-start="1867" data-end="1891">Dịp lễ/khác: 11 (9,4%)</p>
 </li>
 </ul>
-<p data-start="1893" data-end="1937">➡️ <strong data-start="1896" data-end="1909">Cuối tuần</strong> là thời điểm phổ biến nhất.</p>
+<p data-start="1893" data-end="1937"><strong data-start="1896" data-end="1909">Cuối tuần</strong> là thời điểm phổ biến nhất.</p>
 <hr data-start="1939" data-end="1942">
 <h3 data-start="1944" data-end="1979"><strong data-start="1948" data-end="1958">Câu 7:</strong> Khó khăn khi đặt sân</h3>
 <ul data-start="1980" data-end="2142">
@@ -135,7 +135,7 @@
 <p data-start="2124" data-end="2142">Khác: ít đáng kể</p>
 </li>
 </ul>
-<p data-start="2144" data-end="2261">➡️ <strong data-start="2147" data-end="2159">Nổi bật:</strong> Thiếu thông tin sân trống &amp; trùng giờ → cần tập trung vào <strong data-start="2218" data-end="2260">module hiển thị lịch trống và nhắc hẹn</strong>.</p>
+<p data-start="2144" data-end="2261"><strong data-start="2147" data-end="2159">Nổi bật:</strong> Thiếu thông tin sân trống &amp; trùng giờ → cần tập trung vào <strong data-start="2218" data-end="2260">module hiển thị lịch trống và nhắc hẹn</strong>.</p>
 <hr data-start="2263" data-end="2266">
 <h3 data-start="2268" data-end="2304"><strong data-start="2272" data-end="2282">Câu 8:</strong> Cách đặt sân hiện nay</h3>
 <ul data-start="2305" data-end="2495">
@@ -155,7 +155,7 @@
 <p data-start="2460" data-end="2495">Đặt trực tiếp tại sân: 30 (25,4%)</p>
 </li>
 </ul>
-<p data-start="2497" data-end="2571">➡️ <strong data-start="2500" data-end="2532">Đặt sân thủ công chiếm đa số</strong>, ứng dụng đặt sân còn nhiều tiềm năng.</p>
+<p data-start="2497" data-end="2571"><strong data-start="2500" data-end="2532">Đặt sân thủ công chiếm đa số</strong>, ứng dụng đặt sân còn nhiều tiềm năng.</p>
 <hr data-start="2573" data-end="2576">
 <h3 data-start="2578" data-end="2624"><strong data-start="2582" data-end="2592">Câu 9:</strong> Thời gian trung bình để đặt sân</h3>
 <ul data-start="2625" data-end="2721">
@@ -172,7 +172,7 @@
 <p data-start="2704" data-end="2721">30 phút: 6 (5%)</p>
 </li>
 </ul>
-<p data-start="2723" data-end="2774">➡️ Gần <strong data-start="2730" data-end="2762">2/3 người dùng mất 5–15 phút</strong> để đặt sân.</p>
+<p data-start="2723" data-end="2774">Gần <strong data-start="2730" data-end="2762">2/3 người dùng mất 5–15 phút</strong> để đặt sân.</p>
 <hr data-start="2776" data-end="2779">
 <h3 data-start="2781" data-end="2831"><strong data-start="2785" data-end="2796">Câu 10:</strong> Sẵn sàng sử dụng ứng dụng đặt sân?</h3>
 <ul data-start="2832" data-end="2944">
@@ -189,7 +189,7 @@
 <p data-start="2918" data-end="2944">Không quan tâm: 3 (2,5%)</p>
 </li>
 </ul>
-<p data-start="2946" data-end="2996">➡️ <strong data-start="2949" data-end="2958">93,2%</strong> sẵn sàng dùng hoặc thử dùng ứng dụng.</p>
+<p data-start="2946" data-end="2996"><strong data-start="2949" data-end="2958">93,2%</strong> sẵn sàng dùng hoặc thử dùng ứng dụng.</p>
 <hr data-start="2998" data-end="3001">
 <h3 data-start="3003" data-end="3055"><strong data-start="3007" data-end="3018">Câu 11:</strong> Quan tâm việc tìm sân trống dễ dàng?</h3>
 <ul data-start="3056" data-end="3141">
@@ -209,7 +209,7 @@
 <p data-start="3126" data-end="3141">5: 55 (46,6%)</p>
 </li>
 </ul>
-<p data-start="3143" data-end="3218">➡️ <strong data-start="3146" data-end="3165">77,1% (mức 4–5)</strong> cực kỳ quan tâm → <strong data-start="3184" data-end="3202">yếu tố cốt lõi</strong> cần giải quyết.</p>
+<p data-start="3143" data-end="3218"><strong data-start="3146" data-end="3165">77,1% (mức 4–5)</strong> cực kỳ quan tâm → <strong data-start="3184" data-end="3202">yếu tố cốt lõi</strong> cần giải quyết.</p>
 <hr data-start="3220" data-end="3223">
 <h3 data-start="3225" data-end="3275"><strong data-start="3229" data-end="3240">Câu 12:</strong> Quan tâm việc đặt sân nhanh chóng?</h3>
 <ul data-start="3276" data-end="3361">
@@ -229,7 +229,7 @@
 <p data-start="3346" data-end="3361">5: 61 (51,7%)</p>
 </li>
 </ul>
-<p data-start="3363" data-end="3448">➡️ <strong data-start="3366" data-end="3385">78,8% (mức 4–5)</strong> nhấn mạnh <strong data-start="3396" data-end="3406">tốc độ</strong> → cần tối giản thao tác, đặt sân &lt;1 phút.</p>
+<p data-start="3363" data-end="3448"><strong data-start="3366" data-end="3385">78,8% (mức 4–5)</strong> nhấn mạnh <strong data-start="3396" data-end="3406">tốc độ</strong> → cần tối giản thao tác, đặt sân &lt;1 phút.</p>
 <hr data-start="3450" data-end="3453">
 <h3 data-start="3455" data-end="3507"><strong data-start="3459" data-end="3470">Câu 13:</strong> Quan tâm được nhắc nhở lịch đặt sân?</h3>
 <ul data-start="3508" data-end="3595">
@@ -249,7 +249,7 @@
 <p data-start="3580" data-end="3595">5: 34 (28,8%)</p>
 </li>
 </ul>
-<p data-start="3597" data-end="3677">➡️ <strong data-start="3600" data-end="3619">59,3% (mức 4–5)</strong> quan tâm cao → tính năng <strong data-start="3645" data-end="3676">cộng thêm, tăng trải nghiệm</strong>.</p>
+<p data-start="3597" data-end="3677"><strong data-start="3600" data-end="3619">59,3% (mức 4–5)</strong> quan tâm cao → tính năng <strong data-start="3645" data-end="3676">cộng thêm, tăng trải nghiệm</strong>.</p>
 <hr data-start="3679" data-end="3682">
 <h3 data-start="3684" data-end="3738"><strong data-start="3688" data-end="3699">Câu 14:</strong> Quan tâm hình thức thanh toán đa dạng?</h3>
 <ul data-start="3739" data-end="3824">
@@ -269,7 +269,7 @@
 <p data-start="3809" data-end="3824">5: 36 (30,5%)</p>
 </li>
 </ul>
-<p data-start="3826" data-end="3921">➡️ <strong data-start="3829" data-end="3848">60,2% (mức 4–5)</strong> mong muốn <strong data-start="3859" data-end="3889">nhiều hình thức thanh toán</strong> → phát triển ở <strong data-start="3905" data-end="3920">giai đoạn 2</strong>.</p>
+<p data-start="3826" data-end="3921"><strong data-start="3829" data-end="3848">60,2% (mức 4–5)</strong> mong muốn <strong data-start="3859" data-end="3889">nhiều hình thức thanh toán</strong> → phát triển ở <strong data-start="3905" data-end="3920">giai đoạn 2</strong>.</p>
 <hr data-start="3923" data-end="3926">
 <h3 data-start="3928" data-end="3986"><strong data-start="3932" data-end="3943">Câu 15:</strong> Mức độ quan tâm “Biết được chất lượng sân”</h3>
 <ul data-start="3987" data-end="4072">
@@ -289,7 +289,7 @@
 <p data-start="4057" data-end="4072">5: 55 (46,6%)</p>
 </li>
 </ul>
-<p data-start="4074" data-end="4166">➡️ <strong data-start="4077" data-end="4096">75,4% (mức 4–5)</strong> coi trọng <strong data-start="4107" data-end="4125">chất lượng sân</strong> → cần có <strong data-start="4135" data-end="4165">review, hình ảnh, đánh giá</strong>.</p>
+<p data-start="4074" data-end="4166"><strong data-start="4077" data-end="4096">75,4% (mức 4–5)</strong> coi trọng <strong data-start="4107" data-end="4125">chất lượng sân</strong> → cần có <strong data-start="4135" data-end="4165">review, hình ảnh, đánh giá</strong>.</p>
 <hr data-start="4168" data-end="4171">
 <h3 data-start="4173" data-end="4222"><strong data-start="4177" data-end="4188">Câu 16:</strong> Quan tâm lịch sử đặt sân cá nhân?</h3>
 <ul data-start="4223" data-end="4312">
@@ -309,11 +309,11 @@
 <p data-start="4297" data-end="4312">5: 20 (16,9%)</p>
 </li>
 </ul>
-<p data-start="4314" data-end="4478">➡️ Chỉ <strong data-start="4321" data-end="4340">38,1% (mức 4–5)</strong> thực sự quan tâm → <strong data-start="4360" data-end="4391">tính năng phụ, ưu tiên thấp</strong>.<br data-start="4392" data-end="4395">
+<p data-start="4314" data-end="4478">Chỉ <strong data-start="4321" data-end="4340">38,1% (mức 4–5)</strong> thực sự quan tâm → <strong data-start="4360" data-end="4391">tính năng phụ, ưu tiên thấp</strong>.<br data-start="4392" data-end="4395">
 Tuy nhiên, nhóm “khá quan tâm” (28,8%) vẫn có tiềm năng phát triển ở giai đoạn sau.</p>
 <hr data-start="4480" data-end="4483">
 <h2 data-start="4485" data-end="4520">1.3. Insight &amp; Đánh giá giả định</h2>
-<h3 data-start="4522" data-end="4546">🔍 <strong data-start="4529" data-end="4546">Insight chính</strong></h3>
+<h3 data-start="4522" data-end="4546"><strong data-start="4529" data-end="4546">Insight chính</strong></h3>
 <ol data-start="4547" data-end="4927">
 <li data-start="4547" data-end="4648">
 <p data-start="4550" data-end="4648"><strong data-start="4550" data-end="4563">Khó khăn:</strong> Tìm sân trống và trùng giờ → cần <strong data-start="4597" data-end="4645">hiển thị lịch trống, đặt theo thời gian thực</strong>.</p>
@@ -329,7 +329,7 @@ Tuy nhiên, nhóm “khá quan tâm” (28,8%) vẫn có tiềm năng phát tri�
 </li>
 </ol>
 <hr data-start="4929" data-end="4932">
-<h3 data-start="4934" data-end="4964">⚙️ <strong data-start="4941" data-end="4964">Phân loại tính năng</strong></h3>
+<h3 data-start="4934" data-end="4964"> <strong data-start="4941" data-end="4964">Phân loại tính năng</strong></h3>
 <div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
 Mức độ | Tính năng | Tỷ lệ quan tâm
 -- | -- | --
@@ -342,7 +342,7 @@ Bổ sung (Giai đoạn sau) | Lịch sử đặt sân | 38,1%
 
 </div></div>
 <hr data-start="5354" data-end="5357">
-<h3 data-start="5359" data-end="5398">🧩 <strong data-start="5366" data-end="5398">So sánh với giả định ban đầu</strong></h3>
+<h3 data-start="5359" data-end="5398"> <strong data-start="5366" data-end="5398">So sánh với giả định ban đầu</strong></h3>
 <ul data-start="5399" data-end="5657">
 <li data-start="5399" data-end="5461">
 <p data-start="5401" data-end="5461"><strong data-start="5401" data-end="5414">Giả định:</strong> Người dùng khó đặt sân, cần ứng dụng hỗ trợ.</p>
@@ -355,7 +355,7 @@ Bổ sung (Giai đoạn sau) | Lịch sử đặt sân | 38,1%
 </li>
 </ul>
 <hr data-start="5659" data-end="5662">
-<h3 data-start="5664" data-end="5711">💡 <strong data-start="5671" data-end="5711">MVP (Minimum Viable Product) đề xuất</strong></h3>
+<h3 data-start="5664" data-end="5711"> <strong data-start="5671" data-end="5711">MVP (Minimum Viable Product) đề xuất</strong></h3>
 <ol data-start="5712" data-end="5865">
 <li data-start="5712" data-end="5772">
 <p data-start="5715" data-end="5772">Tìm và hiển thị <strong data-start="5731" data-end="5769">lịch sân trống theo thời gian thực</strong>.</p>
@@ -420,7 +420,7 @@ Bổ sung (Giai đoạn sau) | Lịch sử đặt sân | 38,1%
 </li>
 </ul>
 <hr data-start="6536" data-end="6539">
-<p data-start="6541" data-end="6705">✅ <strong data-start="6543" data-end="6556">Tổng kết:</strong><br data-start="6556" data-end="6559">
+<p data-start="6541" data-end="6705"> <strong data-start="6543" data-end="6556">Tổng kết:</strong><br data-start="6556" data-end="6559">
 Khảo sát chứng minh tiềm năng rõ rệt cho một ứng dụng đặt sân cầu lông hiện đại — trọng tâm là <strong data-start="6654" data-end="6704">tốc độ, tiện lợi và minh bạch về thông tin sân</strong>.</p>
 <!--EndFragment-->
 </body>
