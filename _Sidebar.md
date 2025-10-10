@@ -21,12 +21,12 @@
 ---
 
 ## Nhóm Thực Hiện
-**Team Name:** MobileAppL01  
+**Team Name:** L01_BộTứSiêuĐẳng
 **Thành viên:**  
-- Leader: [Phạm Thanh Phong]  
-- Member: [Võ Lê Anh Nghĩa]  
-- Member: [Lý Thanh Nhật Quang]  
-- Member: [Nguyễn Bá Việt Quang]
+- Phạm Thanh Phong 
+- Võ Lê Anh Nghĩa
+- Lý Thanh Nhật Quang
+- Nguyễn Bá Việt Quang
 
 ---
 
