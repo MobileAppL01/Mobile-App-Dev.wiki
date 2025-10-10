@@ -21,9 +21,9 @@
 ---
 
 ## Nhóm Thực Hiện
-**Team Name:** L01_BộTứSiêuĐẳng <br>
-**Thành viên:**  
-- Phạm Thanh Phong 
+**Tên nhóm:** L01_BộTứSiêuĐẳng  
+**Thành viên:**
+- Phạm Thanh Phong
 - Võ Lê Anh Nghĩa
 - Lý Thanh Nhật Quang
 - Nguyễn Bá Việt Quang
