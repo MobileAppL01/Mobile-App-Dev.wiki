@@ -1,7 +1,3 @@
-# Mobile App Project Wiki
-
----
-
 ## Tài liệu Dự án
 - [Trang chủ (Home)](Home)
 - [Giới thiệu Dự án (Project Overview)](1.-Project-Overview)
