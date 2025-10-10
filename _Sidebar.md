@@ -30,4 +30,4 @@
 
 ---
 
-<sub>Cập nhật gần nhất: ![GitHub last commit](https://img.shields.io/github/last-commit/MobileAppL01/Mobile-App-Dev?label=Last%20Update&color=007acc)</sub>
+![GitHub last commit](https://img.shields.io/github/last-commit/MobileAppL01/Mobile-App-Dev?label=Last%20Update&color=007acc)
