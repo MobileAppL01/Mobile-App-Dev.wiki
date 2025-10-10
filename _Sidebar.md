@@ -16,7 +16,7 @@
 ## Công cụ & Tiến độ
 - [Bảng công việc (Project Board)](https://github.com/MobileAppL01/Mobile-App-Dev/projects/1)
 - [Milestones](https://github.com/MobileAppL01/Mobile-App-Dev/milestones)
-- [Repository chính](https://github.com/MobileAppL01/Mobile-App-Dev)
+- [Repository chính](https://github.com/orgs/MobileAppL01/projects/1)
 
 ---
 
