@@ -20,14 +20,4 @@
 
 ---
 
-## Nhóm Thực Hiện
-**Tên nhóm:** L01_BộTứSiêuĐẳng  
-**Thành viên:**
-- Phạm Thanh Phong
-- Võ Lê Anh Nghĩa
-- Lý Thanh Nhật Quang
-- Nguyễn Bá Việt Quang
-
----
-
 ![GitHub last commit](https://img.shields.io/github/last-commit/MobileAppL01/Mobile-App-Dev?label=Last%20Update&color=007acc)
